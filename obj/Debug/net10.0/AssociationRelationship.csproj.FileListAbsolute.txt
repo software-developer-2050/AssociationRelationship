@@ -1,0 +1,14 @@
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\bin\Debug\net10.0\AssociationRelationship.exe
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\bin\Debug\net10.0\AssociationRelationship.deps.json
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\bin\Debug\net10.0\AssociationRelationship.runtimeconfig.json
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\bin\Debug\net10.0\AssociationRelationship.dll
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\bin\Debug\net10.0\AssociationRelationship.pdb
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\obj\Debug\net10.0\AssociationRelationship.GeneratedMSBuildEditorConfig.editorconfig
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\obj\Debug\net10.0\AssociationRelationship.AssemblyInfoInputs.cache
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\obj\Debug\net10.0\AssociationRelationship.AssemblyInfo.cs
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\obj\Debug\net10.0\AssociationRelationship.csproj.CoreCompileInputs.cache
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\obj\Debug\net10.0\AssociationRelationship.dll
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\obj\Debug\net10.0\refint\AssociationRelationship.dll
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\obj\Debug\net10.0\AssociationRelationship.pdb
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\obj\Debug\net10.0\AssociationRelationship.genruntimeconfig.cache
+D:\Lumens-Academy\Practice\AssociationRelationship\AssociationRelationship\obj\Debug\net10.0\ref\AssociationRelationship.dll
